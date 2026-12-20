@@ -3,5 +3,5 @@
 namespace yii\console\controllers;
 
 class ErrorHandler extends \yii\console\ErrorHandler {
-  public static function printException($e) { return (new static())->renderException($e); }
+  public static function printException($e) { $class=get_called_class(); return (new $class())->renderException($e); }
 }

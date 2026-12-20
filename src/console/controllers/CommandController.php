@@ -26,9 +26,9 @@ class CommandController extends \yii\console\Controller {
 // $helpSummary = ''
 
   public function getCmdHelp($id, $t, $alt = []) {
-    if (!$id || !isset(static::$cmdhelp)) return $alt;
+    if (!$id || !isset(get_called_class()::$cmdhelp)) return $alt;
     if (is_object($id) && isset($id->id)) $id = $id->id;
-    $cmd = static::$cmdhelp;
+    $cmd = get_called_class()::$cmdhelp;
     if (!isset($cmd[$id])) return $alt;
     if (is_null($t)) return $cmd[$id];
     if (!isset($cmd[$id][$t])) return $alt;
@@ -64,8 +64,8 @@ class CommandController extends \yii\console\Controller {
 
   public function out($s, $stderr = false) { return ($stderr) ? $this->stderr($s) : $this->stdout($s); }
   public function print($level, $msg, $header = null, $prefix = '') {
-    assert(static::$print[$level], sprintf('bad level: %s', $level));
-    $print = static::$print[$level];
+    assert(get_called_class()::$print[$level], sprintf('bad level: %s', $level));
+    $print = get_called_class()::$print[$level];
     $stderr = @$print['stderr'];
     $signconf = @$print['v'] ?? ['',[]];
     $plus = @$print['+'];

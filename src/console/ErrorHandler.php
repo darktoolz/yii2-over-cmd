@@ -1,6 +1,6 @@
 <?php
 
-namespace over\console\controllers;
+namespace over\console;
 
 class ErrorHandler extends \yii\console\ErrorHandler {
   public static function printException($e) { $class=get_called_class(); return (new $class())->renderException($e); }

@@ -2,10 +2,11 @@
 
 namespace over\console\controllers;
 
+use over\console\ErrorHandler;
+
 use yii\console\Exception;
 use yii\helpers\Console;
 use yii\console\ExitCode;
-use Yii;
 
 class CommandController extends \yii\console\Controller {
   public static $cmdhelp = [

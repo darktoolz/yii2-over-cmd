@@ -18,3 +18,4 @@ RUN echo 'xdebug.cli_color=1' > /etc/${PHP}/conf.d/xdebug.ini
 ADD --exclude=Dockerfile . ${HOME}
 WORKDIR ${HOME}
 RUN composer install
+#RUN composer update -W

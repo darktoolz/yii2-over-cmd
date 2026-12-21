@@ -48,7 +48,7 @@
     }
   },
   "scripts": {
-    "test": "./vendor/bin/yii test"
+    "test": "yii hello --appconfig=src/config/console.php"
   },
   "minimum-stability": "stable",
   "prefer-stable": true

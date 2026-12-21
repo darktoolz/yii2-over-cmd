@@ -1,6 +1,6 @@
 <?php
 
-namespace yii\console\controllers;
+namespace over\console\controllers;
 
 use yii\console\Exception;
 use yii\helpers\Console;

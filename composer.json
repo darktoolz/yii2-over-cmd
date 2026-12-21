@@ -1,22 +1,22 @@
 {
-  "name": "darktoolz/yii2-cmd",
-  "description": "yii2 cmd interface",
+  "name": "darktoolz/yii2-over-cmd",
+  "description": "yii2 over cmd interface",
   "version": "1.0.0",
   "keywords": ["yii2", "extension", "cmd", "multiple"],
   "type": "yii2-extension",
   "license": "BSD-3-Clause",
   "support": {
-     "issues": "https://github.com/darktoolz/yii2-cmd/issues",
-     "source": "https://github.com/darktoolz/yii2-cmd"
+     "issues": "https://github.com/darktoolz/yii2-over-cmd/issues",
+     "source": "https://github.com/darktoolz/yii2-over-cmd"
   },
   "autoload": {
     "psr-4": {
-      "yii\\": "src"
+      "over\\": "src"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "yii\\": "src"
+      "over\\": "src"
     }
   },
   "authors": [{

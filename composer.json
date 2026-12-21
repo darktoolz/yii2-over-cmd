@@ -29,9 +29,7 @@
     "yiisoft/yii2": "^2.0"
   },
   "require-dev": {
-    "composer/composer": "^1.0 | ^2.0@dev",
-    "yidas/yii2-composer-bower-skip": "*",
-    "yiisoft/yii2": "^2.0"
+    "composer/composer": "^1.0 | ^2.0@dev"
   },
   "repositories": [{
     "type": "composer",
@@ -49,7 +47,15 @@
     "yii\\extension": {
       "name": "darktoolz/yii2-over-cmd",
       "alias": {
+        "@over": "src",
         "@over/cmd": "src/config"
+      }
+    },
+    "darktoolz\\yii2-over-cmd": {
+      "name": "darktoolz/yii2-over-cmd",
+      "alias": {
+        "@over_cmd": "src",
+        "@over_cmd/conf": "src/config"
       }
     }
   },

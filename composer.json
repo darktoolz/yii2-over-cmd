@@ -12,12 +12,14 @@
   "autoload": {
     "psr-4": {
       "over\\": "src"
-    }
+    },
+    "files": ["src/config/console.php"]
   },
   "autoload-dev": {
     "psr-4": {
       "over\\": "src"
-    }
+    },
+    "files": ["src/config/console.php"]
   },
   "authors": [{
     "name": "darktoolz",

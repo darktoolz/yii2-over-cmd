@@ -1,0 +1,5 @@
+.git*
+README.md
+composer.lock
+makefile
+src/vendor

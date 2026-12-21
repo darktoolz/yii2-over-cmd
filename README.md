@@ -26,7 +26,7 @@ Alpine-based [Dockerfile](Dockerfile) included. Tested on `7.4`...`8.x-latest` P
 ## usage
 Extend `over\console\controllers\CommandController` to create your cmd action.
 
-See [darktoolz/yii2-over-tester](../yii2-over-tester) as example implementation.
+See [darktoolz/yii2-over-tester](yii2-over-tester) as example implementation.
 
 ## have fun
 To meet Robocop run:
